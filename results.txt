@@ -1,0 +1,44 @@
+[LightGBM] [Info] Total Bins 1020
+[LightGBM] [Info] Number of data points in the train set: 420828, number of used features: 4
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.044524 -> initscore=-3.066178
+[LightGBM] [Info] Start training from score -3.066178
+[LightGBM (FULL)] TRAIN ROC AUC = 0.9519 | PR AUC = 0.5370 | Accuracy = 0.9623
+[LightGBM (FULL)] TRAIN classification report:
+
+
+    accuracy                         0.9623    420828
+   macro avg     0.8260    0.6387    0.6908    420828
+
+15 times better
+
+[LightGBM (FULL)] TEST  ROC AUC = 0.9369 | PR AUC = 0.3764 | Accuracy = 0.9664
+  CV time (FULL): 69.14s | Train time (FULL): 2.09s
+[LightGBM (FULL)] TEST classification report:
+
+    accuracy                         0.9664    207274
+   macro avg     0.7526    0.5972    0.6372    207274
+
+11 times
+
+
+
+[LightGBM (CORESET)] TRAIN ROC AUC = 0.9437 | PR AUC = 0.4878 | Accuracy = 0.9597
+[LightGBM (CORESET)] TRAIN classification report:
+
+    accuracy                         0.9597    420828
+   macro avg     0.7772    0.6585    0.6997    420828
+
+14 times
+
+[LightGBM (CORESET)] TEST  ROC AUC = 0.9320 | PR AUC = 0.3321 | Accuracy = 0.9635
+  CV time (CORESET): 5.15s | Train time (CORESET): 0.35s
+[LightGBM (CORESET)] TEST classification report:
+
+    accuracy                         0.9635    207274
+   macro avg     0.7113    0.6205    0.6521    207274
+
+
+10 times 
+
+
+
